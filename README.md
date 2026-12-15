@@ -52,6 +52,10 @@
 
 ## 安装
 
+本版安装包内置 [mihomo v1.19.35](https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35)。
+升级 clashdock 会保留已部署的内核。要更新正在使用的内核，选择「工具 → 更新 → 内核」，
+服务会重启，连接可能短暂中断。
+
 ### 方式一：.deb（推荐，内置离线种子）
 
 从 [Releases](https://github.com/Trilives/clashdock/releases) 下载对应架构的包，同目录下运行：
@@ -166,7 +170,7 @@ clashdock
 
 ## 许可
 
-clashdock 以 [MIT](LICENSE) 发布。随 .deb 分发的第三方资产：
-mihomo（MIT）、geosite.dat（GPL-3.0，MetaCubeX/meta-rules-dat）、
+clashdock 以 [MIT](LICENSE) 发布。随 .deb 和便携包分发的第三方资产：
+mihomo（GPL-3.0）、geosite.dat（GPL-3.0，MetaCubeX/meta-rules-dat）、
 country.mmdb（DB-IP Country Lite，CC BY 4.0 —— *IP Geolocation by
 [DB-IP](https://db-ip.com)*）。详见 `packaging/copyright`。

@@ -11,7 +11,7 @@
 #   deps/LICENSE.mihomo  -> /usr/share/doc/clashdock/LICENSE.mihomo
 #
 # 装完即可离线初始化（clashdock 不会在初始化阶段下载内核；内核更新由用户在
-# 「运行时管理 → 更新内核」显式触发）。归属与许可见 deps/copyright、deps/LICENSE.mihomo。
+# 「工具 → 更新 → 内核」显式触发）。归属与许可见 deps/copyright、deps/LICENSE.mihomo。
 set -euo pipefail
 
 # 脚本所在目录即便携包解压根目录。

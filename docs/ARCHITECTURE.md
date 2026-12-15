@@ -151,7 +151,8 @@ TUN 开且服务在跑，会额外问是否临时暂停服务保证这次真正�
 ## 6. 离线种子（.deb / 便携包）
 
 两种分发形态都自带 mihomo 内核与基础规则（geosite.dat + DB-IP country.mmdb），装完
-离线即可初始化，初始化阶段不再下载内核：
+离线即可初始化，初始化阶段不再下载内核。测试与发布共用 `scripts/fetch-deb-deps.sh`，
+其中固定上游稳定版与各架构压缩包的 SHA-256，校验通过后重新提取内核。运行时在线更新仍查询最新稳定版。
 
 - **`.deb`**：内核 → `/usr/libexec/clashdock`，规则 → `/usr/share/clashdock/ruleset`
   （落点见 `.goreleaser.yaml` 的 nfpm 契约）。`apt install` 直接铺好。

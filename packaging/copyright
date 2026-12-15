@@ -9,9 +9,9 @@ Comment: clashdock 本体（/usr/bin/clashdock）。完整文本见源仓库 LIC
 
 Files: /usr/libexec/clashdock/mihomo
 Copyright: MetaCubeX and contributors
-License: MIT
+License: GPL-3.0
 Comment: mihomo (Clash.Meta) 内核，未作修改的官方 release 二进制。
- 源代码与完整许可证：https://github.com/MetaCubeX/mihomo
+ 对应源代码：https://github.com/MetaCubeX/mihomo/archive/refs/tags/v1.19.35.tar.gz
  本包附带副本：/usr/share/doc/clashdock/LICENSE.mihomo
 
 Files: /usr/share/clashdock/ruleset/geosite.dat
